@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title> What's For Dinner </title>
+   <link href="./css/bootstrap.min.css" rel="stylesheet">
+   <link rel="stylesheet" href="./css/all.min.css" />
+   <link rel="stylesheet" href="./css/style.css" /> 
+</head>
+<body>
+
+   <!-- Navbar -->
+  <header class="navbar">
+    <div class="brand">
+      <div class="logo-icon">🍴</div>
+      <div class="brand-text">
+        <h1>What's For Dinner</h1>
+        <p>Your daily meal inspiration</p>
+      </div>
+    </div>
+
+    <nav class="nav-links">
+      <button class="nav-icon-btn" title="Saved Recipes">🔖</button>
+      <button class="nav-icon-btn" title="Recent">🕒</button>
+      <button class="nav-icon-btn" title="Settings">⚙️</button>
+      <img class="profile-avatar" src="./images/avatar-4.jpg" alt="Profile">
+    </nav>
+  </header>
+
+  <!-- Main Container -->
+  <main class="main-wrapper">
+    <section class="recipe-card">
+
+      <!-- Left Column: Image & Floating Stats -->
+      <div class="recipe-media">
+        <div class="rating-badge" id="recipe-rating">
+          <span class="star-icon">★</span>
+          <strong>4.8</strong>
+          <span class="reviews-count">(445 reviews)</span>
+        </div>
+
+        <img id="recipe-image" src="./images/photo-1559314809-0d155014e29e.avif" alt="Pad Thai">
+
+        <div class="stats-bar">
+          <div class="stat-item">
+            <span class="stat-icon icon-orange">🕒</span>
+            <span class="stat-label">Prep Time</span>
+            <strong id="prep-time">20 min</strong>
+          </div>
+          <div class="stat-item">
+            <span class="stat-icon icon-red">🔥</span>
+            <span class="stat-label">Cook Time</span>
+            <strong id="cook-time">15 min</strong>
+          </div>
+          <div class="stat-item">
+            <span class="stat-icon icon-blue">👥</span>
+            <span class="stat-label">Servings</span>
+            <strong id="servings">2 people</strong>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right Column: Recipe Details & Tabs -->
+      <div class="recipe-details">
+        <div class="tags-row">
+          <span class="tag-level" id="recipe-level">Intermediate</span>
+          <span class="tag-cuisine" id="recipe-cuisine">Asian</span>
+        </div>
+
+        <div class="title-row">
+          <div class="title-group">
+            <h2 id="recipe-title">Pad Thai</h2>
+            <p class="subtitle" id="recipe-desc">Popular Thai stir-fried noodles with shrimp and peanuts</p>
+          </div>
+          <div class="action-icons">
+            <button type="button" class="action-btn" title="Save Recipe">🔖</button>
+            <button type="button" class="action-btn" title="Share Recipe">🔗</button>
+          </div>
+        </div>
+
+        <!-- Warning Box (Controlled by JS if/else) -->
+        <div class="warning-box" id="time-warning">
+          <span class="warning-icon">⚠️</span>
+          <div class="warning-text">
+            <strong>Extended Preparation Time</strong>
+            <p>This recipe requires more than 45 minutes to prepare. Plan accordingly!</p>
+          </div>
+        </div>
+
+        <!-- Tabs Navigation -->
+        <div class="tabs-header">
+          <button type="button" class="tab-btn active" id="btn-ingredients" data-tab="ingredients">☰ Ingredients</button>
+          <button type="button" class="tab-btn" id="btn-instructions" data-tab="instructions">📖 Instructions</button>
+          <button type="button" class="tab-btn" id="btn-nutrition" data-tab="nutrition">◔ Nutrition</button>
+          <button type="button" class="tab-btn" id="btn-tips" data-tab="tips">💡 Chef's Tips</button>
+        </div>
+
+        <!-- Tab Content Area -->
+        <div class="tab-content" id="tab-content-area">
+          <!-- Injected by JavaScript -->
+        </div>
+
+        <!-- Footer Button -->
+        <div class="card-footer">
+          <button type="button" class="try-btn" id="try-another-btn">🔄 Try Another Recipe</button>
+        </div>
+      </div>
+
+    </section>
+  </main>
+  
+   <script src="./js/bootstrap.bundle.min.js"></script>   
+   <script src="./main.js"></script>
+</body>
+</html> 
